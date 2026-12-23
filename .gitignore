@@ -1,0 +1,23 @@
+# Cloned source and build artifacts
+llama.cpp/
+build/
+out/
+
+# Local model weights (never commit large GGUF files)
+models/
+*.gguf
+*.bin
+*.safetensors
+
+# Logs and temporary files
+*.log
+*.tmp
+*.patch.rej
+*.orig
+
+# Editors and OS files
+.vs/
+.vscode/
+Thumbs.db
+Desktop.ini
+.DS_Store
